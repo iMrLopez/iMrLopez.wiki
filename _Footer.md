@@ -1,1 +1,0 @@
-![](https://www.mindinventory.com/blog/wp-content/uploads/2018/07/native-vs-hybrid1200.jpg)
